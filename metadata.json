@@ -1,0 +1,5 @@
+{
+  "name": "Stealth AI Calculator",
+  "description": "A fully functional calculator with a hidden, high-performance AI assistant activated by a secret code.",
+  "requestFramePermissions": ["microphone"]
+}
